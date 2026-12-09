@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadriddin Do'koni | Denov, Surxondaryo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #1e3799;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 1.5rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #f6b93b;
+        }
+        .hero {
+            background: linear-gradient(rgba(30, 55, 153, 0.85), rgba(12, 36, 97, 0.9)), url('https://unsplash.com') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn {
+            background: #e55039;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #eb2f06;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+            font-size: 2rem;
+            color: #1e3799;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .product-info {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .product-info h3 {
+            margin-bottom: 10px;
+            color: #0c2461;
+            font-size: 1.3rem;
+        }
+        .product-info p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #218c74;
+            margin-bottom: 15px;
+        }
+        .order-btn {
+            background: #1e3799;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .order-btn:hover {
+            background: #0c2461;
+        }
+        .contact-box {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-box p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+        footer {
+            background: #0c2461;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sadriddin Store</h1>
+        <nav>
+            <a href="#asosiy">Asosiy</a>
+            <a href="#mahsulotlar">Mahsulotlar</a>
+            <a href="#aloqa">Aloqa</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="asosiy">
+        <h2>Sadriddin tomonidan sifatli mahsulotlar</h2>
+        <p>Surxondaryo viloyati, Denov tumani bo'ylab hamyonbop narxlar va ishonchli xizmat.</p>
+        <a href="#mahsulotlar" class="btn">Mahsulotlarni ko'rish</a>
+    </section>
+
+    <div class="container" id="mahsulotlar">
+        <h2 class="section-title">Bizning Mahsulotlar</h2>
+        <div class="products">
+            
+            <!-- 1-Mahsulot -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Qo'l soati">
+                <div class="product-info">
+                    <div>
+                        <h3>Zamonaviy Qo'l Soati</h3>
+                        <p>Yuqori sifatli korpus va suvga chidamli mexanizmga ega klassik soat.</p>
+                    </div>
+                    <div>
+                        <div class="price">250 000 so'm</div>
+                        <a href="#aloqa" class="order-btn">Buyurtma berish</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2-Mahsulot -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Simsiz quloqchin">
+                <div class="product-info">
+                    <div>
+                        <h3>Simsiz Quloqchinlar</h3>
+                        <p>Tiniq ovoz va uzoq vaqt quvvat saqlaydigan zamonaviy quloqchin.</p>
+                    </div>
+                    <div>
+                        <div class="price">180 000 so'm</div>
+                        <a href="#aloqa" class="order-btn">Buyurtma berish</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3-Mahsulot -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Sport krossovkasi">
+                <div class="product-info">
+                    <div>
+                        <h3>Sport Krossovkasi</h3>
+                        <p>Kundalik kiyish va sport bilan shug'ullanish uchun yengil va qulay poyabzal.</p>
+                    </div>
+                    <div>
+                        <div class="price">320 000 so'm</div>
+                        <a href="#aloqa" class="order-btn">Buyurtma berish</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container" id="aloqa">
+        <h2 class="section-title">Biz bilan bog'lanish</h2>
+        <div class="contact-box">
+            <p><strong>Mas'ul shaxs:</strong> Sadriddin</p>
+            <p><strong>Manzil:</strong> Surxondaryo viloyati, Denov tumani</p>
+            <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+            <p><strong>Telegram:</strong> @sadriddin_denov</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sadriddin. Surxondaryo viloyati, Denov tumani. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
